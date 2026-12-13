@@ -1,14 +1,11 @@
 import time
 from collections.abc import Iterable
 from dataclasses import dataclass
-from typing import TYPE_CHECKING
+lazy from collections.abc import Callable, Iterator
 
 from based_utils.cli import clear_lines, write_lines
 from based_utils.data import consume
 from based_utils.keyboard import Key, listen_to_keys
-
-if TYPE_CHECKING:
-    from collections.abc import Callable, Iterator
 
 
 class InvalidAnimationItemError[T](Exception):
