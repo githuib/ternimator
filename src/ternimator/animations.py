@@ -1,11 +1,17 @@
+from __future__ import annotations
+
 from functools import reduce
 from itertools import count
-lazy from collections.abc import Callable, Iterator
+from typing import TYPE_CHECKING
 
 from based_utils.cli import term_size
 from based_utils.math import randf
 from kleur import Color, Colored
-lazy from based_utils.cli import Lines
+
+if TYPE_CHECKING:
+    from collections.abc import Callable, Iterator
+
+    from based_utils.cli import Lines
 
 type Animation = Callable[[Lines, int], Lines]
 
