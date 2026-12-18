@@ -59,7 +59,7 @@ def moving_forward(n_frames: int = None) -> Animation:
     return _fixed_length(anim, n_frames)
 
 
-def fuck_me_sideways(n_frames: int = None) -> Animation:
+def fsck_me_sideways(n_frames: int = None) -> Animation:
     def anim(frame_0: Lines, n: int) -> Lines:
         lines = list(frame_0)
         height = len(lines) - 1
